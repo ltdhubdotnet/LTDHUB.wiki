@@ -1,5 +1,7 @@
 Are you tired of searching for the perfect stock images that match your brand's unique vibe? Look no further than Depositphotos. With a library of over 270 million high-quality, royalty-free stock photos and vector images, as well as AI image generation, Depositphotos is a game-changer for graphic designers, marketing agencies, and small businesses.
 
+![Depositphotos Lifetime Deal](https://appsumo2-cdn.appsumo.com/media/deals/images/as-web-Depositphotos_-_16_9.png)
+
 **[Depositphotos Lifetime Deal](https://go.ltdhub.net/depositphotos) offers a library of over 270 million high-quality, royalty-free stock photos and vector images—along with AI image generation.**
 * Get access to a library of over 270 million royalty-free stock photos and vector images
 * Generate images with AI for personal and commercial purposes
